@@ -30,9 +30,9 @@
 ## 3. 下载与安装（Download and Installation）
 
 - **下载地址：**
-  - **GitHub（源码 + 发行版，最推荐）：**  
-  - **百度网盘（发行版）：** <https://pan.baidu.com/s/1CGG7ngVK9ZosxD5_Ksn6Fg>（密码：r8rf）
-  - **蓝奏云（发行版）：** <https://wwayd.lanzouu.com/b014xqypje>（密码：e6rv）
+  - **GitHub（源码 + 发行版，最推荐）：** <https://github.com/xiaowang1917117/Alien-Invasion/>
+  - **百度网盘（发行版）：** <https://pan.baidu.com/s/1CGG7ngVK9ZosxD5_Ksn6Fg/>（密码：r8rf）
+  - **蓝奏云（发行版）：** <https://wwayd.lanzouu.com/b014xqypje/>（密码：e6rv）
 - **安装步骤：**
   - 源码：无需安装，下载到的就是项目根目录。
   - 发行版：下载到 ZIP 压缩包后解压即可。
@@ -57,8 +57,8 @@
     ├─ LICENSE                   # MIT 许可证
     ├─ .gitignore                # 忽略文件
     ├─ data/                     # 游戏数据目录
-    │   ├─ settings.json        # 游戏设置
-    │   └─ high_scores.json     # 历史最高分
+    │   ├─ settings.json         # 游戏设置
+    │   └─ high_scores.json      # 历史最高分
     ├─ images/                   # 游戏图像目录
     │   ├─ ship.png
     │   ├─ ship_smaller.png
@@ -79,17 +79,17 @@
     ├─ music/                    # 游戏音乐目录
     │   └─ in_space.ogg
     └─ fonts/                    # 游戏字体目录
-         └─ slkscr.ttf
+        └─ slkscr.ttf
     </pre>
   - 发行版：
     <pre>
-    Alien Invasion v1.0/           # 游戏目录  
+    Alien Invasion v1.0/         # 游戏目录  
     ├─ AlienInvasion.exe         # 游戏主程序  
     ├─ README.txt                # 游戏说明  
     ├─ LICENSE                   # MIT 许可证  
     └─ data/                     # 游戏数据目录  
-         ├─ settings.json        # 游戏设置  
-         └─ high_scores.json     # 历史最高分  
+        ├─ settings.json         # 游戏设置  
+        └─ high_scores.json      # 历史最高分  
     </pre>
 - **运行方式：**
   - 源码：运行 **alien_invasion.py**。
