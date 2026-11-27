@@ -39,7 +39,7 @@
 - **目录结构：**
   - 源码：
     <pre>
-    AlienInvasion/                 # 项目根目录
+    AlienInvasion/               # 项目根目录
     ├─ alien_invasion.py         # 游戏主脚本
     ├─ settings.py
     ├─ ship.py
