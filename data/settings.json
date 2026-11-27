@@ -1,0 +1,11 @@
+{
+    "screen_width": 1280,
+    "screen_height": 720,
+    "full_screen": true,
+    "fps": 60,
+    "music_on": true,
+    "music_volume": 100,
+    "sound_on": true,
+    "sound_volume": 100,
+    "difficulty": "medium"
+}
