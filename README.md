@@ -55,6 +55,7 @@
     ├─ AlienInvasion.spec        # 打包配置
     ├─ README.md                 # 项目说明
     ├─ LICENSE                   # MIT 许可证
+    ├─ .gitattributes            # 文本配置
     ├─ .gitignore                # 忽略文件
     ├─ data/                     # 游戏数据目录
     │   ├─ settings.json         # 游戏设置
